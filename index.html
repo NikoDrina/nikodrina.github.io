@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nikola Lukic · apps I'd want on my own phone</title>
-<meta name="description" content="A tiny software studio of one in Ohlsdorf, Austria: Smear Campaign, a war of paper against ink fought across a desk; Revolt of 1804, a strategy game of the First Serbian Uprising; Clock Out, a factory you run in minutes a day; Break Glass with Ivo Klad, a roguelite you can pick up in seconds; and Zorya, a link manager that finally makes sense of your bookmarks.">
+<meta name="description" content="A tiny software studio of one in Ohlsdorf, Austria: Smear Campaign, a war of paper against ink fought across a desk; Clock Out, a factory you run in minutes a day; Revolt of 1804, a strategy game of the First Serbian Uprising; Zorya, a link manager that finally makes sense of your bookmarks; and Break Glass with Ivo Klad, a roguelite you can pick up in seconds.">
 <meta name="theme-color" content="#F6F1E7">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nikodrina.github.io/">
 <meta property="og:title" content="Nikola Lukic · apps I'd want on my own phone">
-<meta property="og:description" content="Smear Campaign, Revolt of 1804, Clock Out, Break Glass with Ivo Klad and Zorya: five apps, made and supported by one person in Austria.">
+<meta property="og:description" content="Smear Campaign, Clock Out, Revolt of 1804, Zorya and Break Glass with Ivo Klad: five apps, made and supported by one person in Austria.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF5533'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial,sans-serif' font-size='26' font-weight='900' fill='%2315120E' text-anchor='middle'%3ENL%3C/text%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
 <style>
@@ -219,6 +219,8 @@ a.btn:hover .arrow { transform: translateX(4px); }
 .app--zorya .tag--solid { background: var(--gold); color: var(--navy); border-color: var(--gold); }
 .app--zorya .app__sub { color: var(--gold); opacity: 1; }
 .app--zorya .fan img { border-color: #05061A; background: #05061A; }
+/* (With its text on the right, the constellation turns round, so its stars stay behind the phones.) */
+.app--zorya.app--flip .constellation { transform: scaleX(-1); }
 
 /* About. */
 .about { padding: clamp(80px, 11vw, 150px) 0; }
@@ -350,7 +352,7 @@ a.btn:hover .arrow { transform: translateX(4px); }
     <div>
       <p class="hero__hi">Hi, I'm Nikola.</p>
       <h1>Apps I'd <span class="outline">actually</span> want on <span class="hl">my own</span> phone.</h1>
-      <p class="hero__lede">A tiny software studio of one in Ohlsdorf, Austria. Coming soon: Smear Campaign, a war of paper against ink fought across a desk. New: a strategy game of the 1804 Serbian uprising. Also: a factory you run in minutes a day, a roguelite you can pick up in seconds, and a link manager that finally makes sense of your bookmarks.</p>
+      <p class="hero__lede">A tiny software studio of one in Ohlsdorf, Austria. Coming soon: Smear Campaign, a war of paper against ink fought across a desk. New: a strategy game of the 1804 Serbian uprising. Also: a factory you run in minutes a day, a link manager that finally makes sense of your bookmarks, and a roguelite you can pick up in seconds.</p>
       <div class="hero__cta">
         <a class="btn btn--ink" href="#apps">See the apps <span class="arrow" aria-hidden="true">↓</span></a>
         <a class="btn" href="#support">Get help</a>
@@ -372,8 +374,8 @@ a.btn:hover .arrow { transform: translateX(4px); }
     <span>No investors <i class="star">✶</i></span><span>No subscriptions <i class="star">✶</i></span><span>Support answered by me <i class="star">✶</i></span><span>Made in Austria <i class="star">✶</i></span>
   </div></div>
   <div class="tape__band tape__band--ink"><div class="tape__track">
-    <span>Raise a rebellion <i class="star">✶</i></span><span>Run a factory <i class="star">✶</i></span><span>Smash some glass <i class="star">✶</i></span><span>Map your links <i class="star">✶</i></span><span>One human <i class="star">✶</i></span>
-    <span>Raise a rebellion <i class="star">✶</i></span><span>Run a factory <i class="star">✶</i></span><span>Smash some glass <i class="star">✶</i></span><span>Map your links <i class="star">✶</i></span><span>One human <i class="star">✶</i></span>
+    <span>Run a factory <i class="star">✶</i></span><span>Raise a rebellion <i class="star">✶</i></span><span>Map your links <i class="star">✶</i></span><span>Smash some glass <i class="star">✶</i></span><span>One human <i class="star">✶</i></span>
+    <span>Run a factory <i class="star">✶</i></span><span>Raise a rebellion <i class="star">✶</i></span><span>Map your links <i class="star">✶</i></span><span>Smash some glass <i class="star">✶</i></span><span>One human <i class="star">✶</i></span>
   </div></div>
 </div>
 
@@ -408,34 +410,11 @@ a.btn:hover .arrow { transform: translateX(4px); }
     </div>
   </section>
 
-  <!-- Revolt of 1804 -->
-  <section class="app app--revolt app--flip" id="revolt-1804" aria-labelledby="revolt-1804-title">
+  <!-- Clock Out -->
+  <section class="app app--clock app--flip" id="clock-out" aria-labelledby="clock-out-title">
     <div class="wrap app__grid">
       <div class="app__text reveal">
         <div class="app__top"><span class="app__num">02 / 05</span><span class="tag tag--new">New</span><span class="tag">Game</span></div>
-        <div class="app__title">
-          <img class="app__icon" src="assets/img/icon-revolt.png" alt="" width="256" height="256">
-          <div><h3 id="revolt-1804-title">Revolt of 1804</h3><p class="app__sub">Battle under the plum tree</p></div>
-        </div>
-        <p class="app__kicker">Šumadija rises. Will the villages follow?</p>
-        <p class="app__desc">Lead the First Serbian Uprising on a painted map that turns with the seasons. Win the villages over, arm your bands, and outfight the pasha's columns on hex battlefields where every attack shows its odds before you commit. Three campaigns, from the assembly at Orašac to the walls of Belgrade.</p>
-        <ul class="chips"><li>Hex battles</li><li>3 campaigns</li><li>iPhone &amp; iPad</li><li>Plays offline</li><li>No ads</li></ul>
-        <p class="app__price">The first campaign free · all three for €3.99</p>
-        <div class="app__cta"><a class="btn btn--ink" href="https://apps.apple.com/at/app/revolt-of-1804/id6838113383">Download on the App Store <span class="arrow" aria-hidden="true">→</span></a></div>
-      </div>
-      <div class="deck reveal reveal-delay">
-        <img src="assets/img/revolt-3.jpg" alt="Revolt of 1804: the Orašac campaign's opening card, Šumadija rises" width="1200" height="552" loading="lazy">
-        <img src="assets/img/revolt-1.jpg" alt="Revolt of 1804: rebels and Ottomans face each other across a river on the hex battlefield" width="1200" height="552" loading="lazy">
-        <img src="assets/img/revolt-2.jpg" alt="Revolt of 1804: the painted campaign map in winter, with the guided start" width="1200" height="552" loading="lazy">
-      </div>
-    </div>
-  </section>
-
-  <!-- Clock Out -->
-  <section class="app app--clock" id="clock-out" aria-labelledby="clock-out-title">
-    <div class="wrap app__grid">
-      <div class="app__text reveal">
-        <div class="app__top"><span class="app__num">03 / 05</span><span class="tag tag--new">New</span><span class="tag">Game</span></div>
         <div class="app__title">
           <img class="app__icon" src="assets/img/icon-clock-out.png" alt="" width="256" height="256">
           <div><h3 id="clock-out-title">Clock Out</h3><p class="app__sub">A factory tycoon you plan in minutes</p></div>
@@ -460,33 +439,31 @@ a.btn:hover .arrow { transform: translateX(4px); }
     </div>
   </section>
 
-  <!-- Break Glass -->
-  <section class="app app--glass app--flip" id="break-glass" aria-labelledby="break-glass-title">
-    <span class="shard shard--1" aria-hidden="true"></span><span class="shard shard--2" aria-hidden="true"></span>
-    <span class="shard shard--3" aria-hidden="true"></span><span class="shard shard--4" aria-hidden="true"></span>
-    <span class="potion potion--g" aria-hidden="true"></span><span class="potion potion--y" aria-hidden="true"></span><span class="potion potion--r" aria-hidden="true"></span>
+  <!-- Revolt of 1804 -->
+  <section class="app app--revolt" id="revolt-1804" aria-labelledby="revolt-1804-title">
     <div class="wrap app__grid">
       <div class="app__text reveal">
-        <div class="app__top"><span class="app__num">04 / 05</span><span class="tag tag--solid">Free</span><span class="tag">Game</span></div>
+        <div class="app__top"><span class="app__num">03 / 05</span><span class="tag tag--new">New</span><span class="tag">Game</span></div>
         <div class="app__title">
-          <img class="app__icon" src="assets/img/icon-break-glass.png" alt="" width="256" height="256">
-          <div><h3 id="break-glass-title">Break Glass</h3><p class="app__sub">with Ivo Klad</p></div>
+          <img class="app__icon" src="assets/img/icon-revolt.png" alt="" width="256" height="256">
+          <div><h3 id="revolt-1804-title">Revolt of 1804</h3><p class="app__sub">Battle under the plum tree</p></div>
         </div>
-        <p class="app__kicker">An alchemist wakes up as a hammer.</p>
-        <p class="app__desc">Smash through eight rooms of enchanted glass, cast nine elemental spells, and level a deep skill tree across three paths to brew the cure that turns him human again.</p>
-        <ul class="chips"><li>Roguelite combat</li><li>9 spells</li><li>Hammer skins</li><li>No pay-to-win</li></ul>
-        <div class="app__cta"><a class="btn btn--red" href="https://apps.apple.com/at/app/break-glass-with-ivo-klad/id6791601633">Download on the App Store <span class="arrow" aria-hidden="true">→</span></a></div>
+        <p class="app__kicker">Šumadija rises. Will the villages follow?</p>
+        <p class="app__desc">Lead the First Serbian Uprising on a painted map that turns with the seasons. Win the villages over, arm your bands, and outfight the pasha's columns on hex battlefields where every attack shows its odds before you commit. Three campaigns, from the assembly at Orašac to the walls of Belgrade.</p>
+        <ul class="chips"><li>Hex battles</li><li>3 campaigns</li><li>iPhone &amp; iPad</li><li>Plays offline</li><li>No ads</li></ul>
+        <p class="app__price">The first campaign free · all three for €3.99</p>
+        <div class="app__cta"><a class="btn btn--ink" href="https://apps.apple.com/at/app/revolt-of-1804/id6838113383">Download on the App Store <span class="arrow" aria-hidden="true">→</span></a></div>
       </div>
-      <div class="fan reveal reveal-delay">
-        <img src="assets/img/break-glass-1.webp" alt="Break Glass: hammer up and fight your dishes back" width="560" height="1212" loading="lazy">
-        <img src="assets/img/break-glass-2.webp" alt="Break Glass: conjure whirlwinds or tap into the void" width="560" height="1212" loading="lazy">
-        <img src="assets/img/break-glass-3.webp" alt="Break Glass: pick from various hammer skins" width="560" height="1212" loading="lazy">
+      <div class="deck reveal reveal-delay">
+        <img src="assets/img/revolt-3.jpg" alt="Revolt of 1804: the Orašac campaign's opening card, Šumadija rises" width="1200" height="552" loading="lazy">
+        <img src="assets/img/revolt-1.jpg" alt="Revolt of 1804: rebels and Ottomans face each other across a river on the hex battlefield" width="1200" height="552" loading="lazy">
+        <img src="assets/img/revolt-2.jpg" alt="Revolt of 1804: the painted campaign map in winter, with the guided start" width="1200" height="552" loading="lazy">
       </div>
     </div>
   </section>
 
   <!-- Zorya -->
-  <section class="app app--zorya" id="zorya" aria-labelledby="zorya-title">
+  <section class="app app--zorya app--flip" id="zorya" aria-labelledby="zorya-title">
     <div class="stars" aria-hidden="true"></div>
     <svg class="constellation" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <g stroke="rgba(242,193,78,0.35)" stroke-width="1.5" fill="none">
@@ -499,7 +476,7 @@ a.btn:hover .arrow { transform: translateX(4px); }
     </svg>
     <div class="wrap app__grid">
       <div class="app__text reveal">
-        <div class="app__top"><span class="app__num">05 / 05</span><span class="tag tag--solid">€1.99</span><span class="tag">Productivity</span></div>
+        <div class="app__top"><span class="app__num">04 / 05</span><span class="tag tag--solid">€0.99</span><span class="tag">Productivity</span></div>
         <div class="app__title">
           <img class="app__icon" src="assets/img/icon-zorya.png" alt="" width="256" height="256">
           <div><h3 id="zorya-title">Zorya</h3><p class="app__sub">Link Manager</p></div>
@@ -513,6 +490,31 @@ a.btn:hover .arrow { transform: translateX(4px); }
         <img src="assets/img/zorya-1.webp" alt="Zorya: see your web, not just a list" width="560" height="1212" loading="lazy">
         <img src="assets/img/zorya-3.webp" alt="Zorya: tap on tags to filter and highlight connections" width="560" height="1212" loading="lazy">
         <img src="assets/img/zorya-4.webp" alt="Zorya: switch to list mode for details" width="560" height="1212" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Break Glass -->
+  <section class="app app--glass" id="break-glass" aria-labelledby="break-glass-title">
+    <span class="shard shard--1" aria-hidden="true"></span><span class="shard shard--2" aria-hidden="true"></span>
+    <span class="shard shard--3" aria-hidden="true"></span><span class="shard shard--4" aria-hidden="true"></span>
+    <span class="potion potion--g" aria-hidden="true"></span><span class="potion potion--y" aria-hidden="true"></span><span class="potion potion--r" aria-hidden="true"></span>
+    <div class="wrap app__grid">
+      <div class="app__text reveal">
+        <div class="app__top"><span class="app__num">05 / 05</span><span class="tag tag--solid">Free</span><span class="tag">Game</span></div>
+        <div class="app__title">
+          <img class="app__icon" src="assets/img/icon-break-glass.png" alt="" width="256" height="256">
+          <div><h3 id="break-glass-title">Break Glass</h3><p class="app__sub">with Ivo Klad</p></div>
+        </div>
+        <p class="app__kicker">An alchemist wakes up as a hammer.</p>
+        <p class="app__desc">Smash through eight rooms of enchanted glass, cast nine elemental spells, and level a deep skill tree across three paths to brew the cure that turns him human again.</p>
+        <ul class="chips"><li>Roguelite combat</li><li>9 spells</li><li>Hammer skins</li><li>No pay-to-win</li></ul>
+        <div class="app__cta"><a class="btn btn--red" href="https://apps.apple.com/at/app/break-glass-with-ivo-klad/id6791601633">Download on the App Store <span class="arrow" aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="fan reveal reveal-delay">
+        <img src="assets/img/break-glass-1.webp" alt="Break Glass: hammer up and fight your dishes back" width="560" height="1212" loading="lazy">
+        <img src="assets/img/break-glass-2.webp" alt="Break Glass: conjure whirlwinds or tap into the void" width="560" height="1212" loading="lazy">
+        <img src="assets/img/break-glass-3.webp" alt="Break Glass: pick from various hammer skins" width="560" height="1212" loading="lazy">
       </div>
     </div>
   </section>
@@ -550,31 +552,31 @@ a.btn:hover .arrow { transform: translateX(4px); }
         </details>
         <details>
           <summary>Do the apps track me or show ads?</summary>
-          <p>Smear Campaign, Revolt of 1804, Clock Out and Zorya collect no data and show no ads. Break Glass is free, with optional rewarded ads to revive.</p>
+          <p>Smear Campaign, Clock Out, Revolt of 1804 and Zorya collect no data and show no ads. Break Glass is free, with optional rewarded ads to revive.</p>
         </details>
         <details>
           <summary>Where is my data stored?</summary>
-          <p>Smear Campaign keeps your missions, map records and a battle you left half-fought on your iPhone or iPad, and plays without an internet connection. Revolt of 1804 keeps your campaigns on your iPhone or iPad and doesn't connect to the internet at all. Clock Out keeps your factory on your iPhone and sends nothing anywhere. Zorya syncs privately through your own iCloud, with no account and no password, and has full JSON export and import built in.</p>
+          <p>Smear Campaign keeps your missions, map records and a battle you left half-fought on your iPhone or iPad, and plays without an internet connection. Clock Out keeps your factory on your iPhone and sends nothing anywhere. Revolt of 1804 keeps your campaigns on your iPhone or iPad and doesn't connect to the internet at all. Zorya syncs privately through your own iCloud, with no account and no password, and has full JSON export and import built in.</p>
         </details>
         <details>
           <summary>What does Smear Campaign cost?</summary>
           <p>The first three missions are free, and so is watching the computer fight a battle on two of the maps. One purchase (€1.99) opens missions 4 to 10, practice battles as Paper or as Ink, and all twelve maps, for good, with no ads and no subscription. To restore it on a new iPhone or iPad, open Settings → Full game → Restore.</p>
         </details>
         <details>
-          <summary>What does Revolt of 1804 cost?</summary>
-          <p>The Orašac district campaign and the practice field are free. One purchase (€3.99) opens the two long campaigns, the Belgrade pashaluk and Karađorđe's Serbia, for good, with no ads and no subscription. To restore it on a new iPhone or iPad, open Settings → The whole uprising → Restore.</p>
-        </details>
-        <details>
           <summary>What does Clock Out cost?</summary>
           <p>The first 31 in-game days of every company are free: the game's calendar moves on as you finish each day, not in real time. After that, one purchase (€1.99) unlocks the full game for good, with no ads and no subscription. To restore it on a new phone, open Settings → Full game → Restore purchase.</p>
         </details>
         <details>
+          <summary>What does Revolt of 1804 cost?</summary>
+          <p>The Orašac district campaign and the practice field are free. One purchase (€3.99) opens the two long campaigns, the Belgrade pashaluk and Karađorđe's Serbia, for good, with no ads and no subscription. To restore it on a new iPhone or iPad, open Settings → The whole uprising → Restore.</p>
+        </details>
+        <details>
           <summary>What devices are supported?</summary>
-          <p>Smear Campaign is made for iPhone and iPad, with iOS 26.2 or later. Revolt of 1804 is made for iPhone and iPad, in landscape, with iOS 17 or later. Clock Out is made for iPhone, with iOS 17 or later. Break Glass and Zorya run on iPhone and iPad, and on Apple-silicon Macs. Each App Store listing shows the minimum system version.</p>
+          <p>Smear Campaign is made for iPhone and iPad, with iOS 26.2 or later. Clock Out is made for iPhone, with iOS 17 or later. Revolt of 1804 is made for iPhone and iPad, in landscape, with iOS 17 or later. Zorya and Break Glass run on iPhone and iPad, and on Apple-silicon Macs. Each App Store listing shows the minimum system version.</p>
         </details>
         <details>
           <summary>Where are the privacy policies?</summary>
-          <p>Here: <a href="https://gist.github.com/NikoDrina/1766a6c5721f6f4c61687783768e2d07">Smear Campaign</a>, <a href="https://gist.github.com/NikoDrina/c8e6715a2b4ef701b5458fa8d3f72861">Revolt of 1804</a>, <a href="https://gist.github.com/NikoDrina/d56529ce1ca69260328f16be05bbcb22">Clock Out</a>, <a href="https://gist.github.com/NikoDrina/1137550841e1736f012a484f3e18f34c">Break Glass</a> and <a href="https://gist.github.com/NikoDrina/e68199185fd0bf6ee3df0ecbefcd1f06">Zorya</a>. This website's own is with the <a href="legal.html#privacy">Impressum</a>.</p>
+          <p>Here: <a href="https://gist.github.com/NikoDrina/1766a6c5721f6f4c61687783768e2d07">Smear Campaign</a>, <a href="https://gist.github.com/NikoDrina/d56529ce1ca69260328f16be05bbcb22">Clock Out</a>, <a href="https://gist.github.com/NikoDrina/c8e6715a2b4ef701b5458fa8d3f72861">Revolt of 1804</a>, <a href="https://gist.github.com/NikoDrina/e68199185fd0bf6ee3df0ecbefcd1f06">Zorya</a> and <a href="https://gist.github.com/NikoDrina/1137550841e1736f012a484f3e18f34c">Break Glass</a>. This website's own is with the <a href="legal.html#privacy">Impressum</a>.</p>
         </details>
       </div>
     </div>
@@ -591,10 +593,11 @@ a.btn:hover .arrow { transform: translateX(4px); }
         <a href="legal.html#privacy">Website privacy</a>
         <a href="mailto:zorya.support@gmail.com">Email</a>
         <a href="https://github.com/NikoDrina">GitHub</a>
-        <a href="https://gist.github.com/NikoDrina/c8e6715a2b4ef701b5458fa8d3f72861">Revolt of 1804 privacy</a>
+        <a href="https://gist.github.com/NikoDrina/1766a6c5721f6f4c61687783768e2d07">Smear Campaign privacy</a>
         <a href="https://gist.github.com/NikoDrina/d56529ce1ca69260328f16be05bbcb22">Clock Out privacy</a>
-        <a href="https://gist.github.com/NikoDrina/1137550841e1736f012a484f3e18f34c">Break Glass privacy</a>
+        <a href="https://gist.github.com/NikoDrina/c8e6715a2b4ef701b5458fa8d3f72861">Revolt of 1804 privacy</a>
         <a href="https://gist.github.com/NikoDrina/e68199185fd0bf6ee3df0ecbefcd1f06">Zorya privacy</a>
+        <a href="https://gist.github.com/NikoDrina/1137550841e1736f012a484f3e18f34c">Break Glass privacy</a>
       </div>
     </div>
   </div>
